@@ -1,0 +1,141 @@
+{
+  "params": {
+    "z": 1.645,
+    "review_days": 7,
+    "order_cost": 50.0,
+    "holding_rate": 0.25,
+    "reference_cover": 56,
+    "cost_ratio": 0.7
+  },
+  "test_period": [
+    "2017-07-03",
+    "2017-09-25"
+  ],
+  "totals": {
+    "ss_units": 1240.0,
+    "rop_units": 4380.0,
+    "eoq_median": 1.0,
+    "n_sku": 54
+  },
+  "reference": {
+    "taux_rupture": 0.0,
+    "taux_surstock": 0.030202821869488534,
+    "fill_rate": 1.0,
+    "cout_stockage": 154231.11250291753,
+    "cout_commande": 1955.3571428571431,
+    "cout_rupture": 0.0,
+    "cout_total": 156186.4696457747
+  },
+  "optimized": {
+    "taux_rupture": 0.0,
+    "taux_surstock": 0.8333333333333334,
+    "fill_rate": 1.0,
+    "cout_stockage": 59881.595007336,
+    "cout_commande": 17815.47619047619,
+    "cout_rupture": 0.0,
+    "cout_total": 77697.07119781223
+  },
+  "annual_gain_simulated": 78489.39844796246,
+  "gain_pct": 0.5025364785181047,
+  "illustrative_extrapolation_on_5M": 2512682.392590523,
+  "lead_time_scenarios": [
+    {
+      "delai": "observé",
+      "rupture_ref": 0.0,
+      "rupture_opt": 0.0,
+      "fill_rate_opt": 1.0,
+      "cout_ref": 156186.4696457747,
+      "cout_opt": 77697.07119781224,
+      "gain": 78489.39844796245
+    },
+    {
+      "delai": "7 j",
+      "rupture_ref": 0.0,
+      "rupture_opt": 0.0,
+      "fill_rate_opt": 1.0,
+      "cout_ref": 160498.1336735403,
+      "cout_opt": 70550.0775094009,
+      "gain": 89948.05616413939
+    },
+    {
+      "delai": "14 j",
+      "rupture_ref": 0.0,
+      "rupture_opt": 0.0,
+      "fill_rate_opt": 1.0,
+      "cout_ref": 172245.90637802627,
+      "cout_opt": 79778.2104559935,
+      "gain": 92467.69592203277
+    },
+    {
+      "delai": "28 j",
+      "rupture_ref": 0.0,
+      "rupture_opt": 0.0,
+      "fill_rate_opt": 1.0,
+      "cout_ref": 202901.38767429988,
+      "cout_opt": 100916.15249011232,
+      "gain": 101985.23518418756
+    }
+  ],
+  "service_tradeoff": [
+    {
+      "z": 0.0,
+      "taux_rupture": 0.001763668430335097,
+      "taux_surstock": 0.8333333333333334,
+      "fill_rate": 0.9937895298331174,
+      "cout_stockage": 41215.21586964797,
+      "cout_commande": 17815.47619047619,
+      "cout_rupture": 23670.53715561572,
+      "cout_total": 82701.22921573989
+    },
+    {
+      "z": 0.5,
+      "taux_rupture": 0.0011022927689594356,
+      "taux_surstock": 0.8333333333333334,
+      "fill_rate": 0.9980568467576012,
+      "cout_stockage": 46776.27398583668,
+      "cout_commande": 18032.738095238095,
+      "cout_rupture": 7273.224701361429,
+      "cout_total": 72082.23678243622
+    },
+    {
+      "z": 1.0,
+      "taux_rupture": 0.0,
+      "taux_surstock": 0.8333333333333334,
+      "fill_rate": 1.0,
+      "cout_stockage": 52073.258477993,
+      "cout_commande": 18032.738095238095,
+      "cout_rupture": 0.0,
+      "cout_total": 70105.99657323108
+    },
+    {
+      "z": 1.645,
+      "taux_rupture": 0.0,
+      "taux_surstock": 0.8333333333333334,
+      "fill_rate": 1.0,
+      "cout_stockage": 59881.59500733602,
+      "cout_commande": 17815.47619047619,
+      "cout_rupture": 0.0,
+      "cout_total": 77697.07119781224
+    },
+    {
+      "z": 2.0,
+      "taux_rupture": 0.0,
+      "taux_surstock": 0.8333333333333334,
+      "fill_rate": 1.0,
+      "cout_stockage": 63656.044077276696,
+      "cout_commande": 17815.47619047619,
+      "cout_rupture": 0.0,
+      "cout_total": 81471.52026775289
+    },
+    {
+      "z": 2.5,
+      "taux_rupture": 0.0,
+      "taux_surstock": 0.8333333333333334,
+      "fill_rate": 1.0,
+      "cout_stockage": 69615.5773200818,
+      "cout_commande": 17815.47619047619,
+      "cout_rupture": 0.0,
+      "cout_total": 87431.053510558
+    }
+  ]
+}
