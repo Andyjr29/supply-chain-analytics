@@ -150,7 +150,9 @@ def run_policies(
 
 def summarize(results: pl.DataFrame, prefix: str) -> dict:
     """Agrège ruptures, surstocks, fill rate et coûts d'une politique."""
-    col = lambda name: results[f"{prefix}_{name}"].sum()
+    def col(name: str) -> float:
+        return results[f"{prefix}_{name}"].sum()
+
     demand = col("demande")
     return {
         "taux_rupture": col("jours_rupture") / col("jours"),
