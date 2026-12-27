@@ -1,0 +1,147 @@
+{
+  "analysis_end_exclusive": "2017-10-01",
+  "horizon_weeks": 4,
+  "cutoffs": {
+    "validation": [
+      "2017-04-10",
+      "2017-05-08",
+      "2017-06-05"
+    ],
+    "test": [
+      "2017-07-03",
+      "2017-07-31",
+      "2017-08-28"
+    ]
+  },
+  "n_series": 54,
+  "demand_coverage": 0.9279835390946503,
+  "snaive_fallback_share": 0.0,
+  "models_by_segment": {
+    "AX": "WindowAverage",
+    "BX": "AutoARIMA",
+    "CX": "LightGBM"
+  },
+  "best_simple_baseline": "WindowAverage",
+  "test_global": {
+    "TSB": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "TSB",
+      "wape": 0.08544702946101683,
+      "mae": 3.460868418570753,
+      "biais": -0.0031201086006014856,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "Selection": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "Selection",
+      "wape": 0.08672282993860167,
+      "mae": 3.5125422755687334,
+      "biais": -0.015353626094702167,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "WindowAverage": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "WindowAverage",
+      "wape": 0.08780385582564962,
+      "mae": 3.556327160493827,
+      "biais": -0.014668901927912825,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "ADIDA": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "ADIDA",
+      "wape": 0.09785960780285126,
+      "mae": 3.963616151842028,
+      "biais": 0.018742317846882513,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "AutoETS": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "AutoETS",
+      "wape": 0.1109311104543568,
+      "mae": 4.493052353371988,
+      "biais": 0.045712581484114535,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "Naive": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "Naive",
+      "wape": 0.11209327135563514,
+      "mae": 4.540123456790123,
+      "biais": -0.0031242856054255887,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "LightGBM": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "LightGBM",
+      "wape": 0.11674919194214738,
+      "mae": 4.728702610669136,
+      "biais": -0.051319436850673354,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "AutoARIMA": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "AutoARIMA",
+      "wape": 0.11986297297271624,
+      "mae": 4.854820352842455,
+      "biais": 0.056688843938474655,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "CrostonOptimized": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "CrostonOptimized",
+      "wape": 0.21480625508380521,
+      "mae": 8.700316313162888,
+      "biais": 0.13568896512783649,
+      "demande": 26246.0,
+      "n": 648
+    },
+    "SeasonalNaive": {
+      "split": "test",
+      "niveau": "global",
+      "groupe": "Total",
+      "model": "SeasonalNaive",
+      "wape": 0.25196220376438316,
+      "mae": 10.205246913580247,
+      "biais": 0.15701440219462012,
+      "demande": 26246.0,
+      "n": 648
+    }
+  },
+  "gains_test": {
+    "SeasonalNaive": {
+      "wape": 0.6558101626238411,
+      "mae": 0.6558101626238411
+    },
+    "WindowAverage": {
+      "wape": 0.012311827047715496,
+      "mae": 0.012311827047715607
+    }
+  }
+}
